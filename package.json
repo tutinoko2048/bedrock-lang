@@ -37,7 +37,7 @@
   "devDependencies": {
     "@types/node": "^24",
     "typescript": "7.1.0-beta",
-    "vite-plus": "1.4.0"
+    "vite-plus": "1.9.0"
   },
   "typescript": {
     "contentMapper": {
@@ -50,7 +50,7 @@
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.23.0"
+      "version": "12.28.0"
     },
     "runtime": {
       "name": "node",
@@ -61,5 +61,5 @@
   "engines": {
     "node": "^20.19.0 || >=22.12.0"
   },
-  "packageManager": "pnpm@12.23.0"
+  "packageManager": "pnpm@12.28.0"
 }
